@@ -12,9 +12,9 @@
       "selling_price": 57
     },
     {
-      "element": 330,
-      "purchase_price": 46,
-      "selling_price": 47
+      "element": 4,
+      "purchase_price": 81,
+      "selling_price": 81
     },
     {
       "element": 115,
@@ -22,24 +22,24 @@
       "selling_price": 51
     },
     {
-      "element": 4,
-      "purchase_price": 81,
-      "selling_price": 81
+      "element": 330,
+      "purchase_price": 46,
+      "selling_price": 47
+    },
+    {
+      "element": 565,
+      "purchase_price": 57,
+      "selling_price": 53
     },
     {
       "element": 124,
       "purchase_price": 62,
-      "selling_price": 62
+      "selling_price": 63
     },
     {
       "element": 183,
       "purchase_price": 49,
       "selling_price": 49
-    },
-    {
-      "element": 399,
-      "purchase_price": 80,
-      "selling_price": 78
     },
     {
       "element": 411,
@@ -62,9 +62,9 @@
       "selling_price": 39
     },
     {
-      "element": 565,
-      "purchase_price": 57,
-      "selling_price": 53
+      "element": 399,
+      "purchase_price": 80,
+      "selling_price": 77
     },
     {
       "element": 290,
@@ -78,15 +78,15 @@
     }
   ],
   "bank": 10,
-  "free_transfers": 1,
+  "free_transfers": 2,
   "chips_used": [
     {
       "chip": "freehit",
       "event": 6
     }
   ],
-  "last_event_processed": 12,
-  "overall_rank": 9581086,
+  "last_event_processed": 13,
+  "overall_rank": 9509028,
   "history": [
     {
       "ts": "2026-09-03T15:38:56+00:00",
@@ -276,8 +276,17 @@
       "captain": "E.Le F\u00e9e",
       "hits": 0,
       "claude_verdict": "unavailable"
+    },
+    {
+      "ts": "2026-11-30T21:02:36+00:00",
+      "event": 13,
+      "mode": "transfer",
+      "stage": "opening",
+      "captain": "Haaland",
+      "hits": 0,
+      "claude_verdict": "unavailable"
     }
   ],
-  "notified_event": 12,
-  "notified_final": true
+  "notified_event": 13,
+  "notified_final": false
 }
