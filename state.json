@@ -7,14 +7,9 @@
       "selling_price": 61
     },
     {
-      "element": 8,
-      "purchase_price": 56,
-      "selling_price": 57
-    },
-    {
-      "element": 4,
-      "purchase_price": 81,
-      "selling_price": 81
+      "element": 60,
+      "purchase_price": 58,
+      "selling_price": 58
     },
     {
       "element": 115,
@@ -22,14 +17,9 @@
       "selling_price": 51
     },
     {
-      "element": 330,
-      "purchase_price": 46,
-      "selling_price": 47
-    },
-    {
-      "element": 565,
-      "purchase_price": 57,
-      "selling_price": 53
+      "element": 4,
+      "purchase_price": 81,
+      "selling_price": 81
     },
     {
       "element": 124,
@@ -37,9 +27,19 @@
       "selling_price": 63
     },
     {
-      "element": 183,
-      "purchase_price": 49,
-      "selling_price": 49
+      "element": 453,
+      "purchase_price": 62,
+      "selling_price": 62
+    },
+    {
+      "element": 480,
+      "purchase_price": 79,
+      "selling_price": 79
+    },
+    {
+      "element": 68,
+      "purchase_price": 69,
+      "selling_price": 69
     },
     {
       "element": 411,
@@ -47,9 +47,9 @@
       "selling_price": 156
     },
     {
-      "element": 379,
-      "purchase_price": 91,
-      "selling_price": 92
+      "element": 249,
+      "purchase_price": 57,
+      "selling_price": 57
     },
     {
       "element": 79,
@@ -57,36 +57,40 @@
       "selling_price": 66
     },
     {
-      "element": 497,
-      "purchase_price": 40,
-      "selling_price": 39
-    },
-    {
-      "element": 399,
-      "purchase_price": 80,
-      "selling_price": 77
-    },
-    {
-      "element": 290,
+      "element": 496,
       "purchase_price": 45,
       "selling_price": 45
     },
     {
-      "element": 391,
-      "purchase_price": 56,
-      "selling_price": 55
+      "element": 183,
+      "purchase_price": 49,
+      "selling_price": 49
+    },
+    {
+      "element": 173,
+      "purchase_price": 40,
+      "selling_price": 40
+    },
+    {
+      "element": 334,
+      "purchase_price": 53,
+      "selling_price": 53
     }
   ],
-  "bank": 10,
-  "free_transfers": 2,
+  "bank": 16,
+  "free_transfers": 3,
   "chips_used": [
     {
       "chip": "freehit",
       "event": 6
+    },
+    {
+      "chip": "wildcard",
+      "event": 13
     }
   ],
-  "last_event_processed": 13,
-  "overall_rank": 9509028,
+  "last_event_processed": 14,
+  "overall_rank": 8965442,
   "history": [
     {
       "ts": "2026-09-03T15:38:56+00:00",
@@ -285,8 +289,17 @@
       "captain": "Haaland",
       "hits": 0,
       "claude_verdict": "unavailable"
+    },
+    {
+      "ts": "2026-12-04T16:46:51+00:00",
+      "event": 14,
+      "mode": "transfer",
+      "stage": "opening",
+      "captain": "Barnes",
+      "hits": 0,
+      "claude_verdict": "unavailable"
     }
   ],
-  "notified_event": 13,
+  "notified_event": 14,
   "notified_final": false
 }
