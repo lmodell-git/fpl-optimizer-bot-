@@ -24,7 +24,7 @@
     {
       "element": 124,
       "purchase_price": 62,
-      "selling_price": 63
+      "selling_price": 62
     },
     {
       "element": 453,
@@ -94,7 +94,7 @@
     }
   ],
   "last_event_processed": 15,
-  "overall_rank": 8495460,
+  "overall_rank": 8495442,
   "history": [
     {
       "ts": "2026-09-03T15:38:56+00:00",
@@ -311,8 +311,17 @@
       "captain": "B.Fernandes",
       "hits": 0,
       "claude_verdict": "unavailable"
+    },
+    {
+      "ts": "2026-12-12T10:55:55+00:00",
+      "event": 15,
+      "mode": "transfer",
+      "stage": "final",
+      "captain": "B.Fernandes",
+      "hits": 0,
+      "claude_verdict": "unavailable"
     }
   ],
   "notified_event": 15,
-  "notified_final": false
+  "notified_final": true
 }
