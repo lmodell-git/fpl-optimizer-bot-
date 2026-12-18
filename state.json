@@ -19,7 +19,7 @@
     {
       "element": 4,
       "purchase_price": 81,
-      "selling_price": 81
+      "selling_price": 82
     },
     {
       "element": 124,
@@ -37,29 +37,9 @@
       "selling_price": 79
     },
     {
-      "element": 68,
-      "purchase_price": 69,
-      "selling_price": 69
-    },
-    {
-      "element": 411,
-      "purchase_price": 155,
-      "selling_price": 156
-    },
-    {
-      "element": 249,
-      "purchase_price": 57,
-      "selling_price": 57
-    },
-    {
-      "element": 79,
-      "purchase_price": 66,
-      "selling_price": 67
-    },
-    {
-      "element": 496,
-      "purchase_price": 45,
-      "selling_price": 45
+      "element": 366,
+      "purchase_price": 81,
+      "selling_price": 81
     },
     {
       "element": 183,
@@ -67,9 +47,29 @@
       "selling_price": 50
     },
     {
+      "element": 411,
+      "purchase_price": 155,
+      "selling_price": 156
+    },
+    {
+      "element": 346,
+      "purchase_price": 64,
+      "selling_price": 64
+    },
+    {
+      "element": 496,
+      "purchase_price": 45,
+      "selling_price": 45
+    },
+    {
+      "element": 249,
+      "purchase_price": 57,
+      "selling_price": 57
+    },
+    {
       "element": 173,
       "purchase_price": 40,
-      "selling_price": 40
+      "selling_price": 39
     },
     {
       "element": 334,
@@ -77,8 +77,8 @@
       "selling_price": 53
     }
   ],
-  "bank": 16,
-  "free_transfers": 4,
+  "bank": 8,
+  "free_transfers": 3,
   "chips_used": [
     {
       "chip": "freehit",
@@ -91,10 +91,14 @@
     {
       "chip": "bboost",
       "event": 14
+    },
+    {
+      "chip": "3xc",
+      "event": 15
     }
   ],
-  "last_event_processed": 15,
-  "overall_rank": 8495442,
+  "last_event_processed": 16,
+  "overall_rank": 8350786,
   "history": [
     {
       "ts": "2026-09-03T15:38:56+00:00",
@@ -320,8 +324,17 @@
       "captain": "B.Fernandes",
       "hits": 0,
       "claude_verdict": "unavailable"
+    },
+    {
+      "ts": "2026-12-18T14:51:07+00:00",
+      "event": 16,
+      "mode": "transfer",
+      "stage": "opening",
+      "captain": "Haaland",
+      "hits": 0,
+      "claude_verdict": "unavailable"
     }
   ],
-  "notified_event": 15,
-  "notified_final": true
+  "notified_event": 16,
+  "notified_final": false
 }
