@@ -24,7 +24,7 @@
     {
       "element": 124,
       "purchase_price": 62,
-      "selling_price": 62
+      "selling_price": 63
     },
     {
       "element": 453,
@@ -98,7 +98,7 @@
     }
   ],
   "last_event_processed": 16,
-  "overall_rank": 8350786,
+  "overall_rank": 8350756,
   "history": [
     {
       "ts": "2026-09-03T15:38:56+00:00",
@@ -333,8 +333,17 @@
       "captain": "Haaland",
       "hits": 0,
       "claude_verdict": "unavailable"
+    },
+    {
+      "ts": "2026-12-19T10:32:47+00:00",
+      "event": 16,
+      "mode": "transfer",
+      "stage": "final",
+      "captain": "Haaland",
+      "hits": 0,
+      "claude_verdict": "unavailable"
     }
   ],
   "notified_event": 16,
-  "notified_final": false
+  "notified_final": true
 }
