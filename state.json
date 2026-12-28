@@ -22,6 +22,11 @@
       "selling_price": 82
     },
     {
+      "element": 334,
+      "purchase_price": 53,
+      "selling_price": 54
+    },
+    {
       "element": 124,
       "purchase_price": 62,
       "selling_price": 63
@@ -32,19 +37,14 @@
       "selling_price": 64
     },
     {
-      "element": 480,
-      "purchase_price": 79,
-      "selling_price": 79
+      "element": 127,
+      "purchase_price": 51,
+      "selling_price": 51
     },
     {
-      "element": 366,
-      "purchase_price": 81,
-      "selling_price": 81
-    },
-    {
-      "element": 183,
-      "purchase_price": 49,
-      "selling_price": 50
+      "element": 426,
+      "purchase_price": 117,
+      "selling_price": 117
     },
     {
       "element": 411,
@@ -72,13 +72,13 @@
       "selling_price": 39
     },
     {
-      "element": 334,
-      "purchase_price": 53,
-      "selling_price": 54
+      "element": 183,
+      "purchase_price": 49,
+      "selling_price": 49
     }
   ],
-  "bank": 8,
-  "free_transfers": 4,
+  "bank": 0,
+  "free_transfers": 3,
   "chips_used": [
     {
       "chip": "freehit",
@@ -97,8 +97,8 @@
       "event": 15
     }
   ],
-  "last_event_processed": 17,
-  "overall_rank": 7291130,
+  "last_event_processed": 18,
+  "overall_rank": 7315338,
   "history": [
     {
       "ts": "2026-09-03T15:38:56+00:00",
@@ -360,8 +360,17 @@
       "captain": "B.Fernandes",
       "hits": 0,
       "claude_verdict": "unavailable"
+    },
+    {
+      "ts": "2026-12-28T16:01:36+00:00",
+      "event": 18,
+      "mode": "transfer",
+      "stage": "opening",
+      "captain": "B.Fernandes",
+      "hits": 0,
+      "claude_verdict": "unavailable"
     }
   ],
-  "notified_event": 17,
-  "notified_final": true
+  "notified_event": 18,
+  "notified_final": false
 }
