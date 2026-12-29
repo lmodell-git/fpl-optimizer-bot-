@@ -98,7 +98,7 @@
     }
   ],
   "last_event_processed": 18,
-  "overall_rank": 7315338,
+  "overall_rank": 7315266,
   "history": [
     {
       "ts": "2026-09-03T15:38:56+00:00",
@@ -369,8 +369,17 @@
       "captain": "B.Fernandes",
       "hits": 0,
       "claude_verdict": "unavailable"
+    },
+    {
+      "ts": "2026-12-29T16:26:57+00:00",
+      "event": 18,
+      "mode": "transfer",
+      "stage": "final",
+      "captain": "B.Fernandes",
+      "hits": 0,
+      "claude_verdict": "unavailable"
     }
   ],
   "notified_event": 18,
-  "notified_final": false
+  "notified_final": true
 }
