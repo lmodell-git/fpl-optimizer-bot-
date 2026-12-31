@@ -14,7 +14,7 @@
     {
       "element": 115,
       "purchase_price": 47,
-      "selling_price": 52
+      "selling_price": 53
     },
     {
       "element": 4,
@@ -34,7 +34,7 @@
     {
       "element": 453,
       "purchase_price": 62,
-      "selling_price": 64
+      "selling_price": 65
     },
     {
       "element": 127,
@@ -54,7 +54,7 @@
     {
       "element": 346,
       "purchase_price": 64,
-      "selling_price": 64
+      "selling_price": 65
     },
     {
       "element": 496,
@@ -64,7 +64,7 @@
     {
       "element": 249,
       "purchase_price": 57,
-      "selling_price": 57
+      "selling_price": 56
     },
     {
       "element": 173,
@@ -78,7 +78,7 @@
     }
   ],
   "bank": 0,
-  "free_transfers": 3,
+  "free_transfers": 4,
   "chips_used": [
     {
       "chip": "freehit",
@@ -97,8 +97,8 @@
       "event": 15
     }
   ],
-  "last_event_processed": 18,
-  "overall_rank": 7315266,
+  "last_event_processed": 19,
+  "overall_rank": 7305733,
   "history": [
     {
       "ts": "2026-09-03T15:38:56+00:00",
@@ -378,8 +378,17 @@
       "captain": "B.Fernandes",
       "hits": 0,
       "claude_verdict": "unavailable"
+    },
+    {
+      "ts": "2026-12-31T22:33:24+00:00",
+      "event": 19,
+      "mode": "transfer",
+      "stage": "opening",
+      "captain": "B.Fernandes",
+      "hits": 0,
+      "claude_verdict": "unavailable"
     }
   ],
-  "notified_event": 18,
-  "notified_final": true
+  "notified_event": 19,
+  "notified_final": false
 }
