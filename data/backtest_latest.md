@@ -1,10 +1,10 @@
 ```
 PREDICTION BACKTEST
 ==============================================
-gameweeks scored: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
-rank corr (Spearman):  +0.282   (1 = perfect ranking, 0 = noise)
-mean abs error:        2.08 pts/player
-bias (pred - actual):  -0.16 pts/player
+gameweeks scored: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+rank corr (Spearman):  +0.281   (1 = perfect ranking, 0 = noise)
+mean abs error:        2.07 pts/player
+bias (pred - actual):  -0.20 pts/player
 
 GW1: n=310 corr +0.147  MAE 2.33  bias -0.26  top-15 hit 1/15
       position bias  GKP:-0.6  DEF:-0.2  MID:-0.3  FWD:+0.2
@@ -30,4 +30,16 @@ GW11: n=313 corr +0.236  MAE 2.16  bias -0.27  top-15 hit 1/15
       position bias  GKP:-0.5  DEF:+0.3  MID:-0.5  FWD:-0.8
 GW12: n=310 corr +0.222  MAE 2.10  bias -0.13  top-15 hit 1/15
       position bias  GKP:+0.4  DEF:+0.6  MID:-0.5  FWD:-1.0
+GW13: n=307 corr +0.263  MAE 1.79  bias -0.27  top-15 hit 2/15
+      position bias  GKP:+0.1  DEF:-0.4  MID:-0.2  FWD:-0.4
+GW14: n=309 corr +0.238  MAE 2.10  bias -0.24  top-15 hit 2/15
+      position bias  GKP:-0.5  DEF:-0.1  MID:-0.2  FWD:-0.7
+GW15: n=303 corr +0.269  MAE 2.21  bias -0.33  top-15 hit 1/15
+      position bias  GKP:-0.0  DEF:+0.3  MID:-0.7  FWD:-0.9
+GW16: n=310 corr +0.365  MAE 2.04  bias -0.25  top-15 hit 4/15
+      position bias  GKP:+0.8  DEF:+0.1  MID:-0.6  FWD:-0.4
+GW17: n=306 corr +0.311  MAE 1.98  bias -0.32  top-15 hit 2/15
+      position bias  GKP:-0.8  DEF:-0.2  MID:-0.3  FWD:-0.4
+GW18: n=308 corr +0.254  MAE 2.17  bias -0.37  top-15 hit 1/15
+      position bias  GKP:-0.5  DEF:+0.2  MID:-0.8  FWD:-0.1
 ```
